@@ -1,0 +1,212 @@
+@startuml PULSE_Class_Diagram
+' PULSE - Health Information and Appointment System
+' Class diagram of the domain (model) classes. Render with PlantUML.
+skinparam monochrome true
+skinparam shadowing false
+skinparam classAttributeIconSize 0
+skinparam defaultFontName Arial
+skinparam defaultFontSize 12
+skinparam backgroundColor white
+skinparam classBackgroundColor white
+skinparam classBorderColor black
+skinparam noteBackgroundColor white
+skinparam noteBorderColor black
+skinparam ArrowColor black
+skinparam classFontStyle bold
+hide circle
+skinparam nodesep 60
+skinparam ranksep 70
+hide empty members
+title PULSE - Class Diagram
+
+enum Role <<enumeration>> {
+  PATIENT
+  DOCTOR
+  LAB_TECHNICIAN
+  ADMIN
+}
+class User {
+  - id : long
+  - fullName : String
+  - email : String
+  - role : Role
+  - active : boolean
+  + {static} findByEmail(email : String) : User
+  + {static} findById(userId : long) : User
+  + {static} insertAccount(name, email, hash, role, labId) : long
+  + {static} updatePasswordHash(userId, hash) : void
+}
+class Location {
+  - id : long
+  - addressLine : String
+  - city : String
+  + {static} findOrCreate(addressLine, city) : long
+}
+class LookupItem {
+  - id : long
+  - name : String
+  + {static} findActive(list : LookupList) : List<LookupItem>
+  + {static} findOrCreate(list, name) : long
+  + {static} rename(list, id, newName) : void
+}
+note bottom of LookupItem
+  One class for all DB dropdowns:
+  Specialty, Test Category, Payment Method
+end note
+
+class PatientProfile {
+  - userId : long
+  - contactNumber : String
+  - dateOfBirth : LocalDate
+  - addressLine : String
+  - city : String
+  + {static} findByUserId(patientId) : PatientProfile
+  + {static} update(profile, locationId) : void
+}
+class DoctorProfile {
+  - userId : long
+  - specialtyId : long
+  - qualifications : String
+  - experienceYears : Integer
+  - consultationFee : BigDecimal
+  - freeSlots : int
+  + {static} findByUserId(doctorId) : DoctorProfile
+  + {static} search(specialtyId, city, name, maxFee) : List<DoctorProfile>
+  + {static} update(profile, locationId) : void
+}
+class Consultation {
+  - consultationId : long
+  - attendance : String
+  - symptoms : String
+  - diagnosis : String
+  - advice : String
+  - medicine : String
+  - instructions : String
+  - status : String
+  + {static} findOnlineAppointmentsOfDoctor(doctorId) : List<Consultation>
+  + {static} findByAppointment(appointmentId, ownerIds) : Consultation
+  + {static} findHistoryOfPatient(patientId) : List<Consultation>
+}
+
+class UserAccount {
+  - labId : long
+  - labName : String
+  + {static} search(text, role) : List<UserAccount>
+  + {static} create(name, email, hash, role, labId, adminId) : long
+  + {static} setStatus(userId, active, adminId) : void
+}
+class Laboratory {
+  - id : long
+  - name : String
+  - contactNumber : String
+  - active : boolean
+  + {static} findAll() : List<Laboratory>
+  + {static} insert(name, locationId, contact) : void
+  + {static} setActive(labId, active) : void
+}
+class LabTest {
+  - id : long
+  - testName : String
+  - categoryId : long
+  - price : BigDecimal
+  - preparation : String
+  - available : boolean
+  + {static} search(testName, categoryId, labId, city) : List<LabTest>
+  + {static} insert(test) : void
+  + {static} update(test) : void
+}
+class LabTestRecord {
+  - id : long
+  - testDate : LocalDate
+  - testTime : LocalTime
+  - status : String
+  - resultUploaded : boolean
+  + {static} book(patientId, testId, date, time) : long
+  + {static} findByPatient(patientId) : List<LabTestRecord>
+  + {static} findWaitingForLab(labId) : List<LabTestRecord>
+}
+class LabResult {
+  - id : long
+  - reportDate : LocalDate
+  - fileName : String
+  - mimeType : String
+  + {static} insert(recordId, reportDate, fileName, mimeType, ...) : void
+  + {static} findByPatient(patientId) : List<LabResult>
+  + {static} doctorMayView(doctorId, patientId) : boolean
+}
+
+class ScheduleSlot {
+  - id : long
+  - doctorId : long
+  - date : LocalDate
+  - start : LocalTime
+  - end : LocalTime
+  - status : String
+  + {static} findByDoctor(doctorId) : List<ScheduleSlot>
+  + {static} hasOverlap(doctorId, date, start, end, ignoreId) : boolean
+  + {static} insertSlots(doctorId, date, slots, status) : void
+}
+class Appointment {
+  - id : long
+  - date : LocalDate
+  - start : LocalTime
+  - type : String
+  - reason : String
+  - status : String
+  - fee : BigDecimal
+  - paid : boolean
+  + {static} findFreeSlots(doctorId) : List<ScheduleSlot>
+  + {static} book(patientId, slotId, type, reason) : long
+  + {static} cancel(appointmentId) : int
+}
+class Payment {
+  - id : long
+  - method : String
+  - amount : BigDecimal
+  - status : String
+  - receiptNumber : String
+  + {static} findBillItems(patientId) : List<BillItem>
+  + {static} insert(patientId, item, method, ...) : long
+}
+class Disease {
+  - id : long
+  - name : String
+  - symptoms : String
+  - causes : String
+  - description : String
+  - treatment : String
+  + {static} search(text) : List<Disease>
+  + {static} insert(disease, adminId) : void
+  + {static} update(disease, adminId) : void
+}
+
+' ---- relationships ----
+User --> "1" Role : has
+UserAccount --|> User
+User "1" -- "0..1" PatientProfile : profile >
+User "1" -- "0..1" DoctorProfile : profile >
+UserAccount "*" -- "0..1" Laboratory : works at >
+
+PatientProfile "*" --> "0..1" Location : lives at
+DoctorProfile "*" --> "0..1" Location : clinic at
+Laboratory "*" --> "1" Location : located at
+DoctorProfile "*" --> "0..1" LookupItem : specialty
+LabTest "*" --> "1" LookupItem : category
+Disease "*" --> "0..1" LookupItem : specialty
+
+DoctorProfile "1" *-- "*" ScheduleSlot : defines >
+PatientProfile "1" -- "*" Appointment : books >
+ScheduleSlot "1" -- "0..1" Appointment : booked as >
+Appointment "1" -- "0..1" Consultation : has >
+Consultation "*" -- "*" Disease : diagnoses >
+
+Laboratory "1" *-- "*" LabTest : offers >
+PatientProfile "1" -- "*" LabTestRecord : books >
+LabTest "1" -- "*" LabTestRecord : booked in >
+LabTestRecord "1" -- "0..1" LabResult : result >
+
+Payment "0..1" -- "1" Appointment : pays for >
+Payment "0..1" -- "1" LabTestRecord : pays for >
+note "A Payment is for an Appointment\nOR a LabTestRecord {xor}" as N1
+N1 .. Payment
+@enduml

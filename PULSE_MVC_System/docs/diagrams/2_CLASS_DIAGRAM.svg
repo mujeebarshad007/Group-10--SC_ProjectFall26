@@ -1,0 +1,257 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" font-family="Inter" xmlns:c2pa="http://c2pa.org/manifest">
+<defs>
+<marker id="tri" viewBox="0 0 16 16" refX="15" refY="8" markerWidth="16" markerHeight="16" orient="auto"><path d="M1,1 L15,8 L1,15 Z" fill="#fff" stroke="#14425E" stroke-width="1.6"/></marker>
+<marker id="dia" viewBox="0 0 22 12" refX="1" refY="6" markerWidth="22" markerHeight="12" orient="auto"><path d="M1,6 L11,1 L21,6 L11,11 Z" fill="#14425E"/></marker>
+<marker id="arr" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="11" markerHeight="11" orient="auto"><path d="M1,1 L11,6 L1,11" fill="none" stroke="#14425E" stroke-width="1.6"/></marker>
+</defs>
+<rect width="1920" height="1080" fill="#fff"/>
+<text x="30" y="58" font-size="34" font-weight="700" fill="#14425E">PULSE · Class Diagram</text>
+<text x="30" y="86" font-size="16" fill="#5E7C8F">Domain classes in the model/ folders · each class holds its own SQL (static methods) · 16 classes, 20 tables</text>
+<rect x="1170" y="48" width="30" height="18" rx="4" fill="#EEF3F6" stroke="#5E7C8F" stroke-width="2"/><text x="1210" y="63" font-size="17" fill="#334">Common</text>
+<rect x="1345" y="48" width="30" height="18" rx="4" fill="#E3F3F8" stroke="#127799" stroke-width="2"/><text x="1385" y="63" font-size="17" fill="#334">Huzaifa</text>
+<rect x="1520" y="48" width="30" height="18" rx="4" fill="#E6EDFC" stroke="#2F5FD0" stroke-width="2"/><text x="1560" y="63" font-size="17" fill="#334">Mujeeb</text>
+<rect x="1695" y="48" width="30" height="18" rx="4" fill="#F0EAFA" stroke="#7A4FC2" stroke-width="2"/><text x="1735" y="63" font-size="17" fill="#334">Rayan</text>
+<path d="M280,172 L352,172" fill="none" stroke="#14425E" stroke-width="1.8" marker-end="url(#arr)" stroke-dasharray="7 5"/>
+<path d="M674,172 L602,172" fill="none" stroke="#14425E" stroke-width="1.8" marker-end="url(#tri)"/>
+<path d="M477,333 L477,408" fill="none" stroke="#14425E" stroke-width="1.8" />
+<path d="M562,333 L562,370 L734,370 L734,408" fill="none" stroke="#14425E" stroke-width="1.8" />
+<path d="M924,172 L996,172" fill="none" stroke="#14425E" stroke-width="1.8" />
+<path d="M1246,172 L1318,172" fill="none" stroke="#14425E" stroke-width="1.8" />
+<path d="M1568,172 L1640,172" fill="none" stroke="#14425E" stroke-width="1.8" />
+<path d="M1121,312 L1121,408" fill="none" stroke="#14425E" stroke-width="1.8" />
+<path d="M924,468 L996,468" fill="none" stroke="#14425E" stroke-width="1.8" />
+<path d="M537,608 L537,674 L1056,674 L1056,566" fill="none" stroke="#14425E" stroke-width="1.8" />
+<path d="M570,608 L570,696 L1358,696 L1358,608" fill="none" stroke="#14425E" stroke-width="1.8" />
+<path d="M1443,333 L1443,408" fill="none" stroke="#14425E" stroke-width="1.8" />
+<path d="M1568,468 L1640,468" fill="none" stroke="#14425E" stroke-width="1.8" />
+<path d="M462,608 L462,722" fill="none" stroke="#14425E" stroke-width="1.8" />
+<path d="M799,629 L799,722" fill="none" stroke="#14425E" stroke-width="1.8" marker-start="url(#dia)"/>
+<path d="M674,792 L602,792" fill="none" stroke="#14425E" stroke-width="1.8" />
+<path d="M352,792 L280,792" fill="none" stroke="#14425E" stroke-width="1.8" />
+<path d="M155,722 L155,629" fill="none" stroke="#14425E" stroke-width="1.8" />
+<path d="M1443,722 L1443,608" fill="none" stroke="#14425E" stroke-width="1.8" />
+<path d="M1443,922 L1443,983 L477,983 L477,943" fill="none" stroke="#14425E" stroke-width="1.8" />
+<text x="484" y="352" font-size="15" font-weight="700" fill="#C0392B">1</text>
+<text x="484" y="400" font-size="15" font-weight="700" fill="#C0392B">0..1</text>
+<text x="569" y="352" font-size="15" font-weight="700" fill="#C0392B">1</text>
+<text x="741" y="400" font-size="15" font-weight="700" fill="#C0392B">0..1</text>
+<text x="930" y="191" font-size="15" font-weight="700" fill="#C0392B" text-anchor="start">*</text>
+<text x="990" y="191" font-size="15" font-weight="700" fill="#C0392B" text-anchor="end">0..1</text>
+<text x="960" y="164" font-size="13" font-style="italic" fill="#14425E" text-anchor="middle">works at</text>
+<text x="1252" y="191" font-size="15" font-weight="700" fill="#C0392B" text-anchor="start">1</text>
+<text x="1312" y="191" font-size="15" font-weight="700" fill="#C0392B" text-anchor="end">*</text>
+<text x="1282" y="164" font-size="13" font-style="italic" fill="#14425E" text-anchor="middle">offers</text>
+<text x="1574" y="191" font-size="15" font-weight="700" fill="#C0392B" text-anchor="start">*</text>
+<text x="1634" y="191" font-size="15" font-weight="700" fill="#C0392B" text-anchor="end">1</text>
+<text x="1604" y="164" font-size="13" font-style="italic" fill="#14425E" text-anchor="middle">category</text>
+<text x="1128" y="331" font-size="15" font-weight="700" fill="#C0392B">*</text>
+<text x="1128" y="400" font-size="15" font-weight="700" fill="#C0392B">1</text>
+<text x="930" y="487" font-size="15" font-weight="700" fill="#C0392B" text-anchor="start">*</text>
+<text x="990" y="487" font-size="15" font-weight="700" fill="#C0392B" text-anchor="end">0..1</text>
+<text x="544" y="627" font-size="15" font-weight="700" fill="#C0392B">*</text>
+<text x="1063" y="585" font-size="15" font-weight="700" fill="#C0392B">0..1</text>
+<text x="577" y="627" font-size="15" font-weight="700" fill="#C0392B">1</text>
+<text x="1365" y="627" font-size="15" font-weight="700" fill="#C0392B">*</text>
+<text x="964" y="688" font-size="13" font-style="italic" fill="#14425E" text-anchor="middle">books</text>
+<text x="1450" y="352" font-size="15" font-weight="700" fill="#C0392B">1</text>
+<text x="1450" y="400" font-size="15" font-weight="700" fill="#C0392B">*</text>
+<text x="1574" y="487" font-size="15" font-weight="700" fill="#C0392B" text-anchor="start">1</text>
+<text x="1634" y="487" font-size="15" font-weight="700" fill="#C0392B" text-anchor="end">0..1</text>
+<text x="1604" y="460" font-size="13" font-style="italic" fill="#14425E" text-anchor="middle">result</text>
+<text x="469" y="627" font-size="15" font-weight="700" fill="#C0392B">1</text>
+<text x="469" y="714" font-size="15" font-weight="700" fill="#C0392B">*</text>
+<text x="454" y="670" font-size="13" font-style="italic" fill="#14425E" text-anchor="end">books</text>
+<text x="806" y="648" font-size="15" font-weight="700" fill="#C0392B">1</text>
+<text x="806" y="714" font-size="15" font-weight="700" fill="#C0392B">*</text>
+<text x="668" y="811" font-size="15" font-weight="700" fill="#C0392B" text-anchor="end">1</text>
+<text x="608" y="811" font-size="15" font-weight="700" fill="#C0392B" text-anchor="start">0..1</text>
+<text x="638" y="784" font-size="13" font-style="italic" fill="#14425E" text-anchor="middle">booked</text>
+<text x="346" y="811" font-size="15" font-weight="700" fill="#C0392B" text-anchor="end">1</text>
+<text x="286" y="811" font-size="15" font-weight="700" fill="#C0392B" text-anchor="start">0..1</text>
+<text x="316" y="784" font-size="13" font-style="italic" fill="#14425E" text-anchor="middle">has</text>
+<text x="162" y="714" font-size="15" font-weight="700" fill="#C0392B">*</text>
+<text x="162" y="648" font-size="15" font-weight="700" fill="#C0392B">*</text>
+<text x="147" y="680" font-size="13" font-style="italic" fill="#14425E" text-anchor="end">diagnoses</text>
+<text x="1450" y="714" font-size="15" font-weight="700" fill="#C0392B">0..1</text>
+<text x="1450" y="627" font-size="15" font-weight="700" fill="#C0392B">1</text>
+<text x="1435" y="670" font-size="13" font-style="italic" fill="#14425E" text-anchor="end">pays for</text>
+<text x="1450" y="941" font-size="15" font-weight="700" fill="#C0392B">0..1</text>
+<text x="484" y="962" font-size="15" font-weight="700" fill="#C0392B">1</text>
+<text x="960" y="975" font-size="13" font-style="italic" fill="#14425E" text-anchor="middle">pays for (either appointment or lab test) {xor}</text>
+<rect x="30" y="112" width="250" height="158" rx="8" fill="#fff" stroke="#5E7C8F" stroke-width="2.2"/>
+<path d="M30,120 a8,8 0 0 1 8,-8 h234 a8,8 0 0 1 8,8 v50 h-250 Z" fill="#EEF3F6" stroke="#5E7C8F" stroke-width="2.2"/>
+<text x="155.0" y="132" font-size="12" fill="#556" text-anchor="middle">«enumeration»</text>
+<text x="155.0" y="152" font-size="18" font-weight="700" fill="#14425E" text-anchor="middle">Role</text>
+<text x="44" y="194" font-size="13" fill="#223" font-family="JetBrains Mono">PATIENT</text>
+<text x="44" y="215" font-size="13" fill="#223" font-family="JetBrains Mono">DOCTOR</text>
+<text x="44" y="236" font-size="13" fill="#223" font-family="JetBrains Mono">LAB_TECHNICIAN</text>
+<text x="44" y="257" font-size="13" fill="#223" font-family="JetBrains Mono">ADMIN</text>
+<rect x="352" y="112" width="250" height="221" rx="8" fill="#fff" stroke="#5E7C8F" stroke-width="2.2"/>
+<path d="M352,120 a8,8 0 0 1 8,-8 h234 a8,8 0 0 1 8,8 v36 h-250 Z" fill="#EEF3F6" stroke="#5E7C8F" stroke-width="2.2"/>
+<text x="477.0" y="141" font-size="18" font-weight="700" fill="#14425E" text-anchor="middle">User</text>
+<text x="366" y="180" font-size="13" fill="#223" font-family="JetBrains Mono">- id : long</text>
+<text x="366" y="201" font-size="13" fill="#223" font-family="JetBrains Mono">- fullName : String</text>
+<text x="366" y="222" font-size="13" fill="#223" font-family="JetBrains Mono">- email : String</text>
+<text x="366" y="243" font-size="13" fill="#223" font-family="JetBrains Mono">- role : Role</text>
+<text x="366" y="264" font-size="13" fill="#223" font-family="JetBrains Mono">- active : boolean</text>
+<line x1="352" y1="277" x2="602" y2="277" stroke="#5E7C8F" stroke-width="1.4"/>
+<text x="366" y="297" font-size="13" fill="#1E4E8C" font-family="JetBrains Mono">+ findByEmail(email) : User</text>
+<text x="366" y="318" font-size="13" fill="#1E4E8C" font-family="JetBrains Mono">+ insertAccount(…) : long</text>
+<rect x="674" y="112" width="250" height="158" rx="8" fill="#fff" stroke="#2F5FD0" stroke-width="2.2"/>
+<path d="M674,120 a8,8 0 0 1 8,-8 h234 a8,8 0 0 1 8,8 v36 h-250 Z" fill="#E6EDFC" stroke="#2F5FD0" stroke-width="2.2"/>
+<text x="799.0" y="141" font-size="18" font-weight="700" fill="#14425E" text-anchor="middle">UserAccount</text>
+<text x="688" y="180" font-size="13" fill="#223" font-family="JetBrains Mono">- labId : long</text>
+<text x="688" y="201" font-size="13" fill="#223" font-family="JetBrains Mono">- labName : String</text>
+<line x1="674" y1="214" x2="924" y2="214" stroke="#2F5FD0" stroke-width="1.4"/>
+<text x="688" y="234" font-size="13" fill="#1E4E8C" font-family="JetBrains Mono">+ search(text, role) : List</text>
+<text x="688" y="255" font-size="13" fill="#1E4E8C" font-family="JetBrains Mono">+ setStatus(id, active)</text>
+<rect x="996" y="112" width="250" height="200" rx="8" fill="#fff" stroke="#2F5FD0" stroke-width="2.2"/>
+<path d="M996,120 a8,8 0 0 1 8,-8 h234 a8,8 0 0 1 8,8 v36 h-250 Z" fill="#E6EDFC" stroke="#2F5FD0" stroke-width="2.2"/>
+<text x="1121.0" y="141" font-size="18" font-weight="700" fill="#14425E" text-anchor="middle">Laboratory</text>
+<text x="1010" y="180" font-size="13" fill="#223" font-family="JetBrains Mono">- id : long</text>
+<text x="1010" y="201" font-size="13" fill="#223" font-family="JetBrains Mono">- name : String</text>
+<text x="1010" y="222" font-size="13" fill="#223" font-family="JetBrains Mono">- contactNumber : String</text>
+<text x="1010" y="243" font-size="13" fill="#223" font-family="JetBrains Mono">- active : boolean</text>
+<line x1="996" y1="256" x2="1246" y2="256" stroke="#2F5FD0" stroke-width="1.4"/>
+<text x="1010" y="276" font-size="13" fill="#1E4E8C" font-family="JetBrains Mono">+ findAll() : List</text>
+<text x="1010" y="297" font-size="13" fill="#1E4E8C" font-family="JetBrains Mono">+ insert(name, loc, phone)</text>
+<rect x="1318" y="112" width="250" height="221" rx="8" fill="#fff" stroke="#2F5FD0" stroke-width="2.2"/>
+<path d="M1318,120 a8,8 0 0 1 8,-8 h234 a8,8 0 0 1 8,8 v36 h-250 Z" fill="#E6EDFC" stroke="#2F5FD0" stroke-width="2.2"/>
+<text x="1443.0" y="141" font-size="18" font-weight="700" fill="#14425E" text-anchor="middle">LabTest</text>
+<text x="1332" y="180" font-size="13" fill="#223" font-family="JetBrains Mono">- id : long</text>
+<text x="1332" y="201" font-size="13" fill="#223" font-family="JetBrains Mono">- testName : String</text>
+<text x="1332" y="222" font-size="13" fill="#223" font-family="JetBrains Mono">- price : BigDecimal</text>
+<text x="1332" y="243" font-size="13" fill="#223" font-family="JetBrains Mono">- preparation : String</text>
+<text x="1332" y="264" font-size="13" fill="#223" font-family="JetBrains Mono">- available : boolean</text>
+<line x1="1318" y1="277" x2="1568" y2="277" stroke="#2F5FD0" stroke-width="1.4"/>
+<text x="1332" y="297" font-size="13" fill="#1E4E8C" font-family="JetBrains Mono">+ search(name, cat, city)</text>
+<text x="1332" y="318" font-size="13" fill="#1E4E8C" font-family="JetBrains Mono">+ insert(test)</text>
+<rect x="1640" y="112" width="250" height="158" rx="8" fill="#fff" stroke="#5E7C8F" stroke-width="2.2"/>
+<path d="M1640,120 a8,8 0 0 1 8,-8 h234 a8,8 0 0 1 8,8 v36 h-250 Z" fill="#EEF3F6" stroke="#5E7C8F" stroke-width="2.2"/>
+<text x="1765.0" y="141" font-size="18" font-weight="700" fill="#14425E" text-anchor="middle">LookupItem</text>
+<text x="1654" y="180" font-size="13" fill="#223" font-family="JetBrains Mono">- id : long</text>
+<text x="1654" y="201" font-size="13" fill="#223" font-family="JetBrains Mono">- name : String</text>
+<line x1="1640" y1="214" x2="1890" y2="214" stroke="#5E7C8F" stroke-width="1.4"/>
+<text x="1654" y="234" font-size="13" fill="#1E4E8C" font-family="JetBrains Mono">+ findActive(list) : List</text>
+<text x="1654" y="255" font-size="13" fill="#1E4E8C" font-family="JetBrains Mono">+ findOrCreate(list, name)</text>
+<rect x="30" y="408" width="250" height="221" rx="8" fill="#fff" stroke="#7A4FC2" stroke-width="2.2"/>
+<path d="M30,416 a8,8 0 0 1 8,-8 h234 a8,8 0 0 1 8,8 v36 h-250 Z" fill="#F0EAFA" stroke="#7A4FC2" stroke-width="2.2"/>
+<text x="155.0" y="437" font-size="18" font-weight="700" fill="#14425E" text-anchor="middle">Disease</text>
+<text x="44" y="476" font-size="13" fill="#223" font-family="JetBrains Mono">- id : long</text>
+<text x="44" y="497" font-size="13" fill="#223" font-family="JetBrains Mono">- name : String</text>
+<text x="44" y="518" font-size="13" fill="#223" font-family="JetBrains Mono">- symptoms : String</text>
+<text x="44" y="539" font-size="13" fill="#223" font-family="JetBrains Mono">- treatment : String</text>
+<text x="44" y="560" font-size="13" fill="#223" font-family="JetBrains Mono">- specialty : LookupItem</text>
+<line x1="30" y1="573" x2="280" y2="573" stroke="#7A4FC2" stroke-width="1.4"/>
+<text x="44" y="593" font-size="13" fill="#1E4E8C" font-family="JetBrains Mono">+ search(text) : List</text>
+<text x="44" y="614" font-size="13" fill="#1E4E8C" font-family="JetBrains Mono">+ insert(d, adminId)</text>
+<rect x="352" y="408" width="250" height="200" rx="8" fill="#fff" stroke="#127799" stroke-width="2.2"/>
+<path d="M352,416 a8,8 0 0 1 8,-8 h234 a8,8 0 0 1 8,8 v36 h-250 Z" fill="#E3F3F8" stroke="#127799" stroke-width="2.2"/>
+<text x="477.0" y="437" font-size="18" font-weight="700" fill="#14425E" text-anchor="middle">PatientProfile</text>
+<text x="366" y="476" font-size="13" fill="#223" font-family="JetBrains Mono">- userId : long</text>
+<text x="366" y="497" font-size="13" fill="#223" font-family="JetBrains Mono">- contactNumber : String</text>
+<text x="366" y="518" font-size="13" fill="#223" font-family="JetBrains Mono">- dateOfBirth : LocalDate</text>
+<text x="366" y="539" font-size="13" fill="#223" font-family="JetBrains Mono">- location : Location</text>
+<line x1="352" y1="552" x2="602" y2="552" stroke="#127799" stroke-width="1.4"/>
+<text x="366" y="572" font-size="13" fill="#1E4E8C" font-family="JetBrains Mono">+ findByUserId(id)</text>
+<text x="366" y="593" font-size="13" fill="#1E4E8C" font-family="JetBrains Mono">+ update(p, locationId)</text>
+<rect x="674" y="408" width="250" height="221" rx="8" fill="#fff" stroke="#127799" stroke-width="2.2"/>
+<path d="M674,416 a8,8 0 0 1 8,-8 h234 a8,8 0 0 1 8,8 v36 h-250 Z" fill="#E3F3F8" stroke="#127799" stroke-width="2.2"/>
+<text x="799.0" y="437" font-size="18" font-weight="700" fill="#14425E" text-anchor="middle">DoctorProfile</text>
+<text x="688" y="476" font-size="13" fill="#223" font-family="JetBrains Mono">- userId : long</text>
+<text x="688" y="497" font-size="13" fill="#223" font-family="JetBrains Mono">- specialty : LookupItem</text>
+<text x="688" y="518" font-size="13" fill="#223" font-family="JetBrains Mono">- qualifications : String</text>
+<text x="688" y="539" font-size="13" fill="#223" font-family="JetBrains Mono">- experienceYears : int</text>
+<text x="688" y="560" font-size="13" fill="#223" font-family="JetBrains Mono">- fee : BigDecimal</text>
+<line x1="674" y1="573" x2="924" y2="573" stroke="#127799" stroke-width="1.4"/>
+<text x="688" y="593" font-size="13" fill="#1E4E8C" font-family="JetBrains Mono">+ search(spec, city, fee)</text>
+<text x="688" y="614" font-size="13" fill="#1E4E8C" font-family="JetBrains Mono">+ update(p, locationId)</text>
+<rect x="996" y="408" width="250" height="158" rx="8" fill="#fff" stroke="#5E7C8F" stroke-width="2.2"/>
+<path d="M996,416 a8,8 0 0 1 8,-8 h234 a8,8 0 0 1 8,8 v36 h-250 Z" fill="#EEF3F6" stroke="#5E7C8F" stroke-width="2.2"/>
+<text x="1121.0" y="437" font-size="18" font-weight="700" fill="#14425E" text-anchor="middle">Location</text>
+<text x="1010" y="476" font-size="13" fill="#223" font-family="JetBrains Mono">- id : long</text>
+<text x="1010" y="497" font-size="13" fill="#223" font-family="JetBrains Mono">- addressLine : String</text>
+<text x="1010" y="518" font-size="13" fill="#223" font-family="JetBrains Mono">- city : String</text>
+<line x1="996" y1="531" x2="1246" y2="531" stroke="#5E7C8F" stroke-width="1.4"/>
+<text x="1010" y="551" font-size="13" fill="#1E4E8C" font-family="JetBrains Mono">+ findOrCreate(address, city)</text>
+<rect x="1318" y="408" width="250" height="200" rx="8" fill="#fff" stroke="#2F5FD0" stroke-width="2.2"/>
+<path d="M1318,416 a8,8 0 0 1 8,-8 h234 a8,8 0 0 1 8,8 v36 h-250 Z" fill="#E6EDFC" stroke="#2F5FD0" stroke-width="2.2"/>
+<text x="1443.0" y="437" font-size="18" font-weight="700" fill="#14425E" text-anchor="middle">LabTestRecord</text>
+<text x="1332" y="476" font-size="13" fill="#223" font-family="JetBrains Mono">- id : long</text>
+<text x="1332" y="497" font-size="13" fill="#223" font-family="JetBrains Mono">- testDate : LocalDate</text>
+<text x="1332" y="518" font-size="13" fill="#223" font-family="JetBrains Mono">- testTime : LocalTime</text>
+<text x="1332" y="539" font-size="13" fill="#223" font-family="JetBrains Mono">- status : String</text>
+<line x1="1318" y1="552" x2="1568" y2="552" stroke="#2F5FD0" stroke-width="1.4"/>
+<text x="1332" y="572" font-size="13" fill="#1E4E8C" font-family="JetBrains Mono">+ book(patient, test, date)</text>
+<text x="1332" y="593" font-size="13" fill="#1E4E8C" font-family="JetBrains Mono">+ findByPatient(id) : List</text>
+<rect x="1640" y="408" width="250" height="200" rx="8" fill="#fff" stroke="#2F5FD0" stroke-width="2.2"/>
+<path d="M1640,416 a8,8 0 0 1 8,-8 h234 a8,8 0 0 1 8,8 v36 h-250 Z" fill="#E6EDFC" stroke="#2F5FD0" stroke-width="2.2"/>
+<text x="1765.0" y="437" font-size="18" font-weight="700" fill="#14425E" text-anchor="middle">LabResult</text>
+<text x="1654" y="476" font-size="13" fill="#223" font-family="JetBrains Mono">- id : long</text>
+<text x="1654" y="497" font-size="13" fill="#223" font-family="JetBrains Mono">- reportDate : LocalDate</text>
+<text x="1654" y="518" font-size="13" fill="#223" font-family="JetBrains Mono">- fileName : String</text>
+<text x="1654" y="539" font-size="13" fill="#223" font-family="JetBrains Mono">- mimeType : String</text>
+<line x1="1640" y1="552" x2="1890" y2="552" stroke="#2F5FD0" stroke-width="1.4"/>
+<text x="1654" y="572" font-size="13" fill="#1E4E8C" font-family="JetBrains Mono">+ insert(record, file, tech)</text>
+<text x="1654" y="593" font-size="13" fill="#1E4E8C" font-family="JetBrains Mono">+ findByPatient(id) : List</text>
+<rect x="30" y="722" width="250" height="221" rx="8" fill="#fff" stroke="#127799" stroke-width="2.2"/>
+<path d="M30,730 a8,8 0 0 1 8,-8 h234 a8,8 0 0 1 8,8 v36 h-250 Z" fill="#E3F3F8" stroke="#127799" stroke-width="2.2"/>
+<text x="155.0" y="751" font-size="18" font-weight="700" fill="#14425E" text-anchor="middle">Consultation</text>
+<text x="44" y="790" font-size="13" fill="#223" font-family="JetBrains Mono">- attendance : String</text>
+<text x="44" y="811" font-size="13" fill="#223" font-family="JetBrains Mono">- symptoms : String</text>
+<text x="44" y="832" font-size="13" fill="#223" font-family="JetBrains Mono">- diagnosis : String</text>
+<text x="44" y="853" font-size="13" fill="#223" font-family="JetBrains Mono">- medicine : String</text>
+<text x="44" y="874" font-size="13" fill="#223" font-family="JetBrains Mono">- status : String</text>
+<line x1="30" y1="887" x2="280" y2="887" stroke="#127799" stroke-width="1.4"/>
+<text x="44" y="907" font-size="13" fill="#1E4E8C" font-family="JetBrains Mono">+ findByAppointment(id)</text>
+<text x="44" y="928" font-size="13" fill="#1E4E8C" font-family="JetBrains Mono">+ findHistoryOfPatient(id)</text>
+<rect x="352" y="722" width="250" height="221" rx="8" fill="#fff" stroke="#7A4FC2" stroke-width="2.2"/>
+<path d="M352,730 a8,8 0 0 1 8,-8 h234 a8,8 0 0 1 8,8 v36 h-250 Z" fill="#F0EAFA" stroke="#7A4FC2" stroke-width="2.2"/>
+<text x="477.0" y="751" font-size="18" font-weight="700" fill="#14425E" text-anchor="middle">Appointment</text>
+<text x="366" y="790" font-size="13" fill="#223" font-family="JetBrains Mono">- id : long</text>
+<text x="366" y="811" font-size="13" fill="#223" font-family="JetBrains Mono">- type : ONLINE/PHYSICAL</text>
+<text x="366" y="832" font-size="13" fill="#223" font-family="JetBrains Mono">- reason : String</text>
+<text x="366" y="853" font-size="13" fill="#223" font-family="JetBrains Mono">- status : String</text>
+<text x="366" y="874" font-size="13" fill="#223" font-family="JetBrains Mono">- fee : BigDecimal</text>
+<line x1="352" y1="887" x2="602" y2="887" stroke="#7A4FC2" stroke-width="1.4"/>
+<text x="366" y="907" font-size="13" fill="#1E4E8C" font-family="JetBrains Mono">+ book(patient, slot, type)</text>
+<text x="366" y="928" font-size="13" fill="#1E4E8C" font-family="JetBrains Mono">+ cancel(id) : int</text>
+<rect x="674" y="722" width="250" height="200" rx="8" fill="#fff" stroke="#7A4FC2" stroke-width="2.2"/>
+<path d="M674,730 a8,8 0 0 1 8,-8 h234 a8,8 0 0 1 8,8 v36 h-250 Z" fill="#F0EAFA" stroke="#7A4FC2" stroke-width="2.2"/>
+<text x="799.0" y="751" font-size="18" font-weight="700" fill="#14425E" text-anchor="middle">ScheduleSlot</text>
+<text x="688" y="790" font-size="13" fill="#223" font-family="JetBrains Mono">- id : long</text>
+<text x="688" y="811" font-size="13" fill="#223" font-family="JetBrains Mono">- date : LocalDate</text>
+<text x="688" y="832" font-size="13" fill="#223" font-family="JetBrains Mono">- start, end : LocalTime</text>
+<text x="688" y="853" font-size="13" fill="#223" font-family="JetBrains Mono">- status : String</text>
+<line x1="674" y1="866" x2="924" y2="866" stroke="#7A4FC2" stroke-width="1.4"/>
+<text x="688" y="886" font-size="13" fill="#1E4E8C" font-family="JetBrains Mono">+ insertSlots(doctor, …)</text>
+<text x="688" y="907" font-size="13" fill="#1E4E8C" font-family="JetBrains Mono">+ hasOverlap(…) : boolean</text>
+<rect x="1318" y="722" width="250" height="200" rx="8" fill="#fff" stroke="#7A4FC2" stroke-width="2.2"/>
+<path d="M1318,730 a8,8 0 0 1 8,-8 h234 a8,8 0 0 1 8,8 v36 h-250 Z" fill="#F0EAFA" stroke="#7A4FC2" stroke-width="2.2"/>
+<text x="1443.0" y="751" font-size="18" font-weight="700" fill="#14425E" text-anchor="middle">Payment</text>
+<text x="1332" y="790" font-size="13" fill="#223" font-family="JetBrains Mono">- method : String</text>
+<text x="1332" y="811" font-size="13" fill="#223" font-family="JetBrains Mono">- amount : BigDecimal</text>
+<text x="1332" y="832" font-size="13" fill="#223" font-family="JetBrains Mono">- status : String</text>
+<text x="1332" y="853" font-size="13" fill="#223" font-family="JetBrains Mono">- receiptNumber : String</text>
+<line x1="1318" y1="866" x2="1568" y2="866" stroke="#7A4FC2" stroke-width="1.4"/>
+<text x="1332" y="886" font-size="13" fill="#1E4E8C" font-family="JetBrains Mono">+ findBillItems(patient)</text>
+<text x="1332" y="907" font-size="13" fill="#1E4E8C" font-family="JetBrains Mono">+ insert(…) : long  (demo)</text>
+<rect x="996" y="722" width="250" height="150" rx="8" fill="#FFFBEA" stroke="#C9A227" stroke-width="1.6"/>
+<text x="1010" y="750" font-size="15" font-weight="700" fill="#5A4A10">Active Record style:</text>
+<text x="1010" y="774" font-size="15" font-weight="400" fill="#5A4A10">each class runs its own SQL</text>
+<text x="1010" y="798" font-size="15" font-weight="400" fill="#5A4A10">through static methods, e.g.</text>
+<text x="1010" y="822" font-size="15" font-weight="400" fill="#5A4A10">LabTestRecord.book(…)</text>
+<text x="1010" y="846" font-size="15" font-weight="400" fill="#5A4A10">→ INSERT INTO lab_test_record</text>
+<rect x="1640" y="722" width="250" height="150" rx="8" fill="#FFFBEA" stroke="#C9A227" stroke-width="1.6"/>
+<text x="1654" y="750" font-size="15" font-weight="700" fill="#5A4A10">LookupItem = one class for</text>
+<text x="1654" y="774" font-size="15" font-weight="400" fill="#5A4A10">the DB dropdown lists:</text>
+<text x="1654" y="798" font-size="15" font-weight="400" fill="#5A4A10">Specialty · Test Category ·</text>
+<text x="1654" y="822" font-size="15" font-weight="400" fill="#5A4A10">Payment Method</text>
+<text x="1654" y="846" font-size="15" font-weight="400" fill="#5A4A10">(Admin can add new ones)</text>
+<text x="30" y="1052" font-size="14" fill="#556">Lines:</text>
+<path d="M90,1047 L140,1047" stroke="#14425E" stroke-width="1.8" fill="none" /><text x="150" y="1052" font-size="14" fill="#334">association</text>
+<path d="M258,1047 L308,1047" stroke="#14425E" stroke-width="1.8" fill="none" marker-end="url(#tri)"/><text x="318" y="1052" font-size="14" fill="#334">inherits (extends)</text>
+<path d="M482,1047 L532,1047" stroke="#14425E" stroke-width="1.8" fill="none" marker-start="url(#dia)"/><text x="542" y="1052" font-size="14" fill="#334">composition (slot belongs to doctor)</text>
+<path d="M850,1047 L900,1047" stroke="#14425E" stroke-width="1.8" fill="none" marker-end="url(#arr)" stroke-dasharray="7 5"/><text x="910" y="1052" font-size="14" fill="#334">uses</text>
+<text x="1890" y="1052" font-size="14" fill="#C0392B" text-anchor="end">red numbers = multiplicity</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYToxN2I3NTcxZi0xOTk4LTQyMGItOGEyZC0zNmI3OWY1YjcwMzUAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaL0LI7pzjAZdLGYw3SKGmZwAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDoxMTI1NWNlYy0yNDc0LTRiZWEtOWEwNi1kMjU2MzdlZjA2ZmVscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNosC0WnjgNfWL5TETSEFx2YwAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggwpqlJ9CnlSuNk8sPZySpDRWPwEqXNa3FKv9eNhiOTBCkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaKPeUr6GFZ1Tr/Vq3f7R/hEAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIGnOw8vBSK+mUaIChTjsjUeV8A7zIjOumvb0kECc+jtVZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GWguZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjE3Yjc1NzFmLTE5OTgtNDIwYi04YTJkLTM2Yjc5ZjViNzAzNS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmQzNDUwZjc5LWY3MDQtNDZjMS1hYjAzLWE2ZWRkNTE0ZWY2OHJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCDCmqUn0KeVK42Tyw9nJKkNFY/ASpc1rcUq/142GI5MEKJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggqtnRfFcE3fhRQmDdhqWgV3kxRucDIkBwed7rwis3XBmiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggdsQv9d6oi6+oajzfUU3F3K9ELfIgD1DqYEr2Mn4E7MF0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQKKrsVxYWZuI4rAvBxGsBLLV1gaXKVMHCjjBTb0ChAvZUcmS4mUoaR3SANdzdHrhJM0XcxZK2lBBnTVOiTDBvv0=</c2pa:manifest></metadata></svg>

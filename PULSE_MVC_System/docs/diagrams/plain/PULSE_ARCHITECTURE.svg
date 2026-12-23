@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1290" font-family="Arial" fill="black" xmlns:c2pa="http://c2pa.org/manifest">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto"><path d="M0,0 L10,5 L0,10 z"/></marker></defs>
+<rect width="1920" height="1290" fill="white"/>
+<text x="960.0" y="44" font-size="28" font-weight="bold" text-anchor="middle">PULSE - Three-Layer Architecture and Data Flow</text>
+<text x="960.0" y="72" font-size="17" text-anchor="middle">Java Swing desktop application · MVC · JDBC · MySQL</text>
+<g stroke="black" stroke-width="2" fill="white"><circle cx="640" cy="100" r="11"/><line x1="640" y1="111" x2="640" y2="142"/><line x1="623" y1="122" x2="657" y2="122"/><line x1="640" y1="142" x2="626" y2="166"/><line x1="640" y1="142" x2="654" y2="166"/></g>
+<text x="640" y="188" font-size="15" text-anchor="middle">Patient</text>
+<g stroke="black" stroke-width="2" fill="white"><circle cx="855" cy="100" r="11"/><line x1="855" y1="111" x2="855" y2="142"/><line x1="838" y1="122" x2="872" y2="122"/><line x1="855" y1="142" x2="841" y2="166"/><line x1="855" y1="142" x2="869" y2="166"/></g>
+<text x="855" y="188" font-size="15" text-anchor="middle">Doctor</text>
+<g stroke="black" stroke-width="2" fill="white"><circle cx="1070" cy="100" r="11"/><line x1="1070" y1="111" x2="1070" y2="142"/><line x1="1053" y1="122" x2="1087" y2="122"/><line x1="1070" y1="142" x2="1056" y2="166"/><line x1="1070" y1="142" x2="1084" y2="166"/></g>
+<text x="1070" y="188" font-size="15" text-anchor="middle">Lab Technician</text>
+<g stroke="black" stroke-width="2" fill="white"><circle cx="1285" cy="100" r="11"/><line x1="1285" y1="111" x2="1285" y2="142"/><line x1="1268" y1="122" x2="1302" y2="122"/><line x1="1285" y1="142" x2="1271" y2="166"/><line x1="1285" y1="142" x2="1299" y2="166"/></g>
+<text x="1285" y="188" font-size="15" text-anchor="middle">Administrator</text>
+<rect x="250" y="215" width="1420" height="205" fill="white" stroke="black" stroke-width="2.5"/>
+<rect x="250" y="215" width="1420" height="34" fill="white" stroke="black" stroke-width="2.5"/>
+<text x="264" y="238" font-size="18" text-anchor="start" font-weight="bold">Layer 1 - Presentation Layer (View)</text>
+<text x="1656" y="238" font-size="14" text-anchor="end" font-style="italic">package pulse.*.view  ·  Swing screens: show data, read input</text>
+<rect x="270.0" y="265" width="330.0" height="105" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="435.0" y="289" font-size="15" text-anchor="middle" font-weight="bold">common.view</text>
+<text x="435.0" y="312" font-size="14" text-anchor="middle">AuthScreen (sign in / register)</text>
+<text x="435.0" y="332" font-size="14" text-anchor="middle">HomePanel, MyAccountPanel</text>
+<text x="435.0" y="352" font-size="14" text-anchor="middle">LookupAdminPanel</text>
+<rect x="620.0" y="265" width="330.0" height="105" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="785.0" y="289" font-size="15" text-anchor="middle" font-weight="bold">huzaifa.view</text>
+<text x="785.0" y="312" font-size="14" text-anchor="middle">SearchDoctorPanel</text>
+<text x="785.0" y="332" font-size="14" text-anchor="middle">DoctorProfilePanel, PatientProfilePanel</text>
+<text x="785.0" y="352" font-size="14" text-anchor="middle">OnlineDiagnosisPanel</text>
+<rect x="970.0" y="265" width="330.0" height="105" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="1135.0" y="289" font-size="15" text-anchor="middle" font-weight="bold">mujeeb.view</text>
+<text x="1135.0" y="312" font-size="14" text-anchor="middle">SearchLabTestPanel</text>
+<text x="1135.0" y="332" font-size="14" text-anchor="middle">UploadLabResultPanel, ViewLabResultsPanel</text>
+<text x="1135.0" y="352" font-size="14" text-anchor="middle">ManageAccountsPanel, LaboratoriesPanel</text>
+<rect x="1320.0" y="265" width="330.0" height="105" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="1485.0" y="289" font-size="15" text-anchor="middle" font-weight="bold">rayan.view</text>
+<text x="1485.0" y="312" font-size="14" text-anchor="middle">BookAppointmentPanel, MyAppointmentsPanel</text>
+<text x="1485.0" y="332" font-size="14" text-anchor="middle">DefineSchedulePanel, MakePaymentPanel</text>
+<text x="1485.0" y="352" font-size="14" text-anchor="middle">ManageDiseasePanel</text>
+<text x="960.0" y="405" font-size="14" text-anchor="middle">Shared UI: MainFrame · AppScreens (role menu) · Navigator · BasePanel · FormGrid · DataTable · LookupComboBox · UiTask (background thread)</text>
+<rect x="250" y="520" width="1420" height="205" fill="white" stroke="black" stroke-width="2.5"/>
+<rect x="250" y="520" width="1420" height="34" fill="white" stroke="black" stroke-width="2.5"/>
+<text x="264" y="543" font-size="18" text-anchor="start" font-weight="bold">Layer 2 - Business Logic Layer (Controller)</text>
+<text x="1656" y="543" font-size="14" text-anchor="end" font-style="italic">package pulse.*.controller  ·  role check, validation, business rules</text>
+<rect x="270.0" y="570" width="330.0" height="105" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="435.0" y="594" font-size="15" text-anchor="middle" font-weight="bold">common.controller</text>
+<text x="435.0" y="617" font-size="14" text-anchor="middle">AuthController, HomeController</text>
+<text x="435.0" y="637" font-size="14" text-anchor="middle">AccountController</text>
+<text x="435.0" y="657" font-size="14" text-anchor="middle">LookupAdminController</text>
+<rect x="620.0" y="570" width="330.0" height="105" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="785.0" y="594" font-size="15" text-anchor="middle" font-weight="bold">huzaifa.controller</text>
+<text x="785.0" y="617" font-size="14" text-anchor="middle">SearchDoctorController</text>
+<text x="785.0" y="637" font-size="14" text-anchor="middle">DoctorProfile / PatientProfile</text>
+<text x="785.0" y="657" font-size="14" text-anchor="middle">OnlineDiagnosisController</text>
+<rect x="970.0" y="570" width="330.0" height="105" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="1135.0" y="594" font-size="15" text-anchor="middle" font-weight="bold">mujeeb.controller</text>
+<text x="1135.0" y="617" font-size="14" text-anchor="middle">SearchLabTestController</text>
+<text x="1135.0" y="637" font-size="14" text-anchor="middle">UploadLabResult / ViewLabResults</text>
+<text x="1135.0" y="657" font-size="14" text-anchor="middle">ManageAccounts / LabCatalogue</text>
+<rect x="1320.0" y="570" width="330.0" height="105" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="1485.0" y="594" font-size="15" text-anchor="middle" font-weight="bold">rayan.controller</text>
+<text x="1485.0" y="617" font-size="14" text-anchor="middle">AppointmentController</text>
+<text x="1485.0" y="637" font-size="14" text-anchor="middle">ScheduleController</text>
+<text x="1485.0" y="657" font-size="14" text-anchor="middle">PaymentController, DiseaseController</text>
+<text x="960.0" y="710" font-size="14" text-anchor="middle">Shared: SessionContext (who is signed in, which role) · Validator (input rules) · PasswordHasher (PBKDF2) · Result&lt;T&gt; (data or error message)</text>
+<rect x="250" y="825" width="1420" height="205" fill="white" stroke="black" stroke-width="2.5"/>
+<rect x="250" y="825" width="1420" height="34" fill="white" stroke="black" stroke-width="2.5"/>
+<text x="264" y="848" font-size="18" text-anchor="start" font-weight="bold">Layer 3 - Data Access Layer (Model)</text>
+<text x="1656" y="848" font-size="14" text-anchor="end" font-style="italic">package pulse.*.model + pulse.common.db  ·  domain classes run their own SQL</text>
+<rect x="270.0" y="875" width="330.0" height="105" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="435.0" y="899" font-size="15" text-anchor="middle" font-weight="bold">common.model</text>
+<text x="435.0" y="922" font-size="14" text-anchor="middle">User, Location</text>
+<text x="435.0" y="942" font-size="14" text-anchor="middle">LookupItem (dropdowns)</text>
+<text x="435.0" y="962" font-size="14" text-anchor="middle">Dashboard</text>
+<rect x="620.0" y="875" width="330.0" height="105" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="785.0" y="899" font-size="15" text-anchor="middle" font-weight="bold">huzaifa.model</text>
+<text x="785.0" y="922" font-size="14" text-anchor="middle">PatientProfile</text>
+<text x="785.0" y="942" font-size="14" text-anchor="middle">DoctorProfile</text>
+<text x="785.0" y="962" font-size="14" text-anchor="middle">Consultation</text>
+<rect x="970.0" y="875" width="330.0" height="105" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="1135.0" y="899" font-size="15" text-anchor="middle" font-weight="bold">mujeeb.model</text>
+<text x="1135.0" y="922" font-size="14" text-anchor="middle">Laboratory, LabTest</text>
+<text x="1135.0" y="942" font-size="14" text-anchor="middle">LabTestRecord, LabResult</text>
+<text x="1135.0" y="962" font-size="14" text-anchor="middle">UserAccount</text>
+<rect x="1320.0" y="875" width="330.0" height="105" fill="white" stroke="black" stroke-width="1.5"/>
+<text x="1485.0" y="899" font-size="15" text-anchor="middle" font-weight="bold">rayan.model</text>
+<text x="1485.0" y="922" font-size="14" text-anchor="middle">ScheduleSlot, Appointment</text>
+<text x="1485.0" y="942" font-size="14" text-anchor="middle">Payment, BillItem</text>
+<text x="1485.0" y="962" font-size="14" text-anchor="middle">Disease</text>
+<text x="960.0" y="1015" font-size="14" text-anchor="middle">common.db: DatabaseConnection (JDBC, reads config/db.properties) · PreparedStatement + transactions · DbErrors · MigrationRunner</text>
+<path d="M640.0,1175 v62 a320,24 0 0 0 640,0 v-62" fill="white" stroke="black" stroke-width="2"/><ellipse cx="960.0" cy="1175" rx="320" ry="24" fill="white" stroke="black" stroke-width="2"/>
+<text x="960.0" y="1216" font-size="18" text-anchor="middle" font-weight="bold">MySQL Database  (20 tables)</text>
+<text x="960.0" y="1238" font-size="13" text-anchor="middle">user_account, doctor_profile, lab_test_record, doctor_appointment, payment, ...</text>
+<line x1="960.0" y1="200" x2="960.0" y2="213" stroke="black" stroke-width="1.8" marker-end="url(#a)"/>
+<text x="972.0" y="210" font-size="13" text-anchor="start" font-style="italic">use the screens</text>
+<line x1="340" y1="420" x2="340" y2="520" stroke="black" stroke-width="1.8" marker-end="url(#a)"/>
+<text x="356" y="462.0" font-size="14" text-anchor="start" font-weight="bold">(1) Request</text>
+<text x="356" y="482.0" font-size="13" text-anchor="start" font-style="italic">form values + button click</text>
+<line x1="1580" y1="520" x2="1580" y2="420" stroke="black" stroke-width="1.8" marker-end="url(#a)"/>
+<text x="1564" y="462.0" font-size="14" text-anchor="end" font-weight="bold">(6) Response</text>
+<text x="1564" y="482.0" font-size="13" text-anchor="end" font-style="italic">Result&lt;T&gt;: data to show or error</text>
+<line x1="340" y1="725" x2="340" y2="825" stroke="black" stroke-width="1.8" marker-end="url(#a)"/>
+<text x="356" y="767.0" font-size="14" text-anchor="start" font-weight="bold">(2) Validated data</text>
+<text x="356" y="787.0" font-size="13" text-anchor="start" font-style="italic">controller calls model method</text>
+<line x1="1580" y1="825" x2="1580" y2="725" stroke="black" stroke-width="1.8" marker-end="url(#a)"/>
+<text x="1564" y="767.0" font-size="14" text-anchor="end" font-weight="bold">(5) Domain objects</text>
+<text x="1564" y="787.0" font-size="13" text-anchor="end" font-style="italic">List&lt;LabTest&gt;, Appointment, ...</text>
+<line x1="800.0" y1="1030" x2="800.0" y2="1155" stroke="black" stroke-width="1.8" marker-end="url(#a)"/>
+<text x="784.0" y="1084.5" font-size="14" text-anchor="end" font-weight="bold">(3) SQL query</text>
+<text x="784.0" y="1104.5" font-size="13" text-anchor="end" font-style="italic">SELECT / INSERT / UPDATE</text>
+<line x1="1120.0" y1="1155" x2="1120.0" y2="1030" stroke="black" stroke-width="1.8" marker-end="url(#a)"/>
+<text x="1136.0" y="1084.5" font-size="14" text-anchor="start" font-weight="bold">(4) ResultSet rows</text>
+<text x="1136.0" y="1104.5" font-size="13" text-anchor="start" font-style="italic">or SQL error (DbErrors)</text>
+<rect x="20" y="215" width="210" height="815" fill="white" stroke="black" stroke-width="1.2" stroke-dasharray="6 4"/>
+<text x="125" y="245" font-size="16" text-anchor="middle" font-weight="bold">Rules</text>
+<text x="125" y="275" font-size="14" text-anchor="middle">Each layer talks only</text>
+<text x="125" y="297" font-size="14" text-anchor="middle">to the layer below it.</text>
+<text x="125" y="319" font-size="14" text-anchor="middle"></text>
+<text x="125" y="341" font-size="14" text-anchor="middle">View: no SQL,</text>
+<text x="125" y="363" font-size="14" text-anchor="middle">no business rules.</text>
+<text x="125" y="385" font-size="14" text-anchor="middle"></text>
+<text x="125" y="407" font-size="14" text-anchor="middle">Controller: no Swing</text>
+<text x="125" y="429" font-size="14" text-anchor="middle">code, no SQL.</text>
+<text x="125" y="451" font-size="14" text-anchor="middle"></text>
+<text x="125" y="473" font-size="14" text-anchor="middle">Model: no screens,</text>
+<text x="125" y="495" font-size="14" text-anchor="middle">only data + SQL.</text>
+<text x="125" y="517" font-size="14" text-anchor="middle"></text>
+<text x="125" y="539" font-size="14" text-anchor="middle">Each member owns</text>
+<text x="125" y="561" font-size="14" text-anchor="middle">one folder with the</text>
+<text x="125" y="583" font-size="14" text-anchor="middle">same 3 layers.</text>
+<rect x="1690" y="215" width="210" height="815" fill="white" stroke="black" stroke-width="1.2" stroke-dasharray="6 4"/>
+<text x="1795" y="245" font-size="16" text-anchor="middle" font-weight="bold">Example flow</text>
+<text x="1795" y="266" font-size="14" text-anchor="middle" font-style="italic">Book a lab test</text>
+<text x="1795" y="300" font-size="14" text-anchor="middle">(1) SearchLabTestPanel</text>
+<text x="1795" y="322" font-size="14" text-anchor="middle">sends test, date, time</text>
+<text x="1795" y="344" font-size="14" text-anchor="middle"></text>
+<text x="1795" y="366" font-size="14" text-anchor="middle">(2) SearchLabTest-</text>
+<text x="1795" y="388" font-size="14" text-anchor="middle">Controller.bookTest()</text>
+<text x="1795" y="410" font-size="14" text-anchor="middle">checks role = PATIENT,</text>
+<text x="1795" y="432" font-size="14" text-anchor="middle">date, hours 08:00-19:59</text>
+<text x="1795" y="454" font-size="14" text-anchor="middle"></text>
+<text x="1795" y="476" font-size="14" text-anchor="middle">(3) LabTestRecord.book()</text>
+<text x="1795" y="498" font-size="14" text-anchor="middle">INSERT INTO</text>
+<text x="1795" y="520" font-size="14" text-anchor="middle">lab_test_record</text>
+<text x="1795" y="542" font-size="14" text-anchor="middle"></text>
+<text x="1795" y="564" font-size="14" text-anchor="middle">(4) MySQL returns</text>
+<text x="1795" y="586" font-size="14" text-anchor="middle">the new record id</text>
+<text x="1795" y="608" font-size="14" text-anchor="middle"></text>
+<text x="1795" y="630" font-size="14" text-anchor="middle">(5) id goes back to</text>
+<text x="1795" y="652" font-size="14" text-anchor="middle">the controller</text>
+<text x="1795" y="674" font-size="14" text-anchor="middle"></text>
+<text x="1795" y="696" font-size="14" text-anchor="middle">(6) Result.ok: panel</text>
+<text x="1795" y="718" font-size="14" text-anchor="middle">shows a success popup</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYToxN2QwMDExYS0zY2IxLTRmYzgtODc5Ni1hODY5Nzk2MTAyZTYAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaIytsjnDXrW505+VpR0aEBMAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDpiZjljZmQ4Ny0wN2JhLTQ4MDgtYjZjNi0wYzExNzc2Y2I4YmNscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNo4kzkkK8VF57NYRnlztJ2WQAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggrqBruh4bXq8tX/oyCX9FA8z4GBg0trVGR4XTT5utcyakZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaLnYEqZfPOEU4dryWdtNMBIAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIPsB1WX4rJKQillIjs67sWBHEUtsJ+X5YI6Nj9OQiwKgZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GT0ZZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjE3ZDAwMTFhLTNjYjEtNGZjOC04Nzk2LWE4Njk3OTYxMDJlNi9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjhmZGI0ZTU5LWU5YTQtNDRjYy1iYzNmLTc1MzNhNWJhNzlkZnJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCCuoGu6Hhtery1f+jIJf0UDzPgYGDS2tUZHhdNPm61zJqJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggEKZsuSxDVbEzCOiaGW4BIEdG+X2BbyA3EaO+k1lKaDKiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggWzXUviDf8Wb7IK1GNrXic/QsIcu4hOmCWUanOJJ8kSN0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQKECppvWjooc1Kakojrf7ZiPuHExiAW5z/SrHOjBJWThQMW7LQPCbYh87In0vB/gD1TiAuWTaTnVkw2G/QkBn2M=</c2pa:manifest></metadata></svg>

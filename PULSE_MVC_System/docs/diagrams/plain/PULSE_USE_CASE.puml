@@ -1,0 +1,73 @@
+@startuml PULSE_Use_Case
+skinparam monochrome true
+skinparam shadowing false
+skinparam backgroundColor white
+skinparam defaultFontName Arial
+skinparam defaultFontSize 13
+skinparam usecaseBackgroundColor white
+skinparam actorBackgroundColor white
+skinparam rectangleBackgroundColor white
+left to right direction
+title PULSE - Use Case Diagram
+
+actor "Unregistered User" as U
+actor "Patient" as P
+actor "Doctor" as D
+actor "Lab Technician" as T
+actor "Administrator" as A
+actor "Registered User" as R
+P -up-|> R
+D -up-|> R
+T -up-|> R
+A -up-|> R
+
+rectangle "PULSE System" {
+  usecase "Register\n(Patient / Doctor)" as UC1
+  usecase "Sign In" as UC2
+  usecase "Manage My Account" as UC3
+  usecase "Search Doctor" as UC4
+  usecase "Make Appointment" as UC5
+  usecase "Make Payment" as UC6
+  usecase "Manage Patient Profile" as UC7
+  usecase "Search Lab Test" as UC8
+  usecase "Book Lab Test" as UC9
+  usecase "Manage Appointments\n(view / cancel)" as UC10
+  usecase "View Lab Results" as UC11
+  usecase "View Consultation History" as UC12
+  usecase "View Disease Information" as UC13
+  usecase "Manage Doctor Profile" as UC14
+  usecase "Define / Update Schedule" as UC15
+  usecase "Online Diagnosis" as UC16
+  usecase "Upload Lab Results" as UC17
+  usecase "Manage User Accounts" as UC18
+  usecase "Manage Laboratories\nand Lab Tests" as UC19
+  usecase "Manage Disease Information" as UC20
+  usecase "Manage Dropdown Lists" as UC21
+}
+
+U -- UC1
+R -- UC2
+R -- UC3
+P -- UC4
+P -- UC5
+P -- UC6
+P -- UC7
+P -- UC8
+UC9 .> UC8 : <<extend>>
+P -- UC10
+P -- UC11
+P -- UC12
+P -- UC13
+D -- UC10
+D -- UC11
+D -- UC12
+D -- UC13
+D -- UC14
+D -- UC15
+D -- UC16
+T -- UC17
+A -- UC18
+A -- UC19
+A -- UC20
+A -- UC21
+@enduml
